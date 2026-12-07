@@ -1,0 +1,126 @@
+{
+  "scope": "Reviewed figures for the experimental results report. Real-photo figures are face-redacted after evaluation.",
+  "files": [
+    {
+      "path": "docs/assets/experiment-results/tcega-final-patterns.png",
+      "kind": "texture",
+      "source_sha256": "0849d86d51299cd48d3f0222414a8457afb7661cec88e6470845725c5e8d62be",
+      "sha256": "0849d86d51299cd48d3f0222414a8457afb7661cec88e6470845725c5e8d62be",
+      "bytes": 2422318,
+      "dimensions": [
+        1200,
+        1425
+      ]
+    },
+    {
+      "path": "docs/assets/experiment-results/advtiles-distance-patterns.png",
+      "kind": "texture",
+      "source_sha256": "b4c3ab76e1673252333ce462c62a8b8e777f629437ac65e4f993a69645afd102",
+      "sha256": "b4c3ab76e1673252333ce462c62a8b8e777f629437ac65e4f993a69645afd102",
+      "bytes": 1124868,
+      "dimensions": [
+        2250,
+        1200
+      ]
+    },
+    {
+      "path": "docs/assets/experiment-results/advtiles-distance-renders.png",
+      "kind": "synthetic_render",
+      "source_sha256": "fbcf4e5bec579a7f3dbdb61b21d551a4e739c3c739feea72aca144f4220e6dea",
+      "sha256": "fbcf4e5bec579a7f3dbdb61b21d551a4e739c3c739feea72aca144f4220e6dea",
+      "bytes": 733227,
+      "dimensions": [
+        1280,
+        1620
+      ]
+    },
+    {
+      "path": "docs/assets/experiment-results/advtiles-selection-origins.png",
+      "kind": "texture",
+      "source_sha256": "0f8f22b9aebce22d05bd006114f82f5bb62a5eb948aa914536062356f40d6bd1",
+      "sha256": "0f8f22b9aebce22d05bd006114f82f5bb62a5eb948aa914536062356f40d6bd1",
+      "bytes": 589714,
+      "dimensions": [
+        1950,
+        1275
+      ]
+    },
+    {
+      "path": "docs/assets/experiment-results/front-patch-renders.png",
+      "kind": "synthetic_render",
+      "source_sha256": "f72dec479a450f70ca4163b4b004c08d4a9cd54db86312d581fe0579d3f391da",
+      "sha256": "f72dec479a450f70ca4163b4b004c08d4a9cd54db86312d581fe0579d3f391da",
+      "bytes": 2358105,
+      "dimensions": [
+        2080,
+        960
+      ]
+    },
+    {
+      "path": "docs/assets/experiment-results/photo-mask-process.png",
+      "kind": "redacted_photo_figure",
+      "source_sha256": "e2ebc07a0e3eba09475b960315b806d260962ece4fab9a9917f2fcd261a2e9d9",
+      "sha256": "e2ebc07a0e3eba09475b960315b806d260962ece4fab9a9917f2fcd261a2e9d9",
+      "bytes": 1414182,
+      "dimensions": [
+        1280,
+        2080
+      ]
+    },
+    {
+      "path": "docs/assets/experiment-results/photo-10-14-context.png",
+      "kind": "redacted_photo_figure",
+      "source_sha256": "4a6dfaaddca835ed66b22062bd0bd18d6d83df24adf3174cc4279fde8b43734f",
+      "sha256": "4a6dfaaddca835ed66b22062bd0bd18d6d83df24adf3174cc4279fde8b43734f",
+      "bytes": 1919002,
+      "dimensions": [
+        1200,
+        1550
+      ]
+    },
+    {
+      "path": "docs/assets/experiment-results/photo-matched-10.png",
+      "kind": "redacted_photo_figure",
+      "source_sha256": "6b83ac46d5d7552c65f5d046a9606f477977d3b230066b895570f399513d4f9e",
+      "sha256": "6b83ac46d5d7552c65f5d046a9606f477977d3b230066b895570f399513d4f9e",
+      "bytes": 897309,
+      "dimensions": [
+        1600,
+        760
+      ]
+    },
+    {
+      "path": "docs/assets/experiment-results/photo-repeat-10.png",
+      "kind": "redacted_photo_figure",
+      "source_sha256": "ad6df59e9e0bd4318b5210605e665908fa6fbac8787353fa51ae9fff9f6d79ce",
+      "sha256": "ad6df59e9e0bd4318b5210605e665908fa6fbac8787353fa51ae9fff9f6d79ce",
+      "bytes": 1469497,
+      "dimensions": [
+        1320,
+        1200
+      ]
+    },
+    {
+      "path": "docs/assets/experiment-results/photo-repeat-14.png",
+      "kind": "redacted_photo_figure",
+      "source_sha256": "86da21d4f257d6b4167d4f90c3ed16f114374e62203654887015ea91075ba2ea",
+      "sha256": "86da21d4f257d6b4167d4f90c3ed16f114374e62203654887015ea91075ba2ea",
+      "bytes": 1490175,
+      "dimensions": [
+        1320,
+        1200
+      ]
+    },
+    {
+      "path": "docs/assets/experiment-results/advtiles-three-seeds.png",
+      "kind": "chart",
+      "data": "docs/results/key-experiments.json",
+      "sha256": "b9ca38936e94aac61efa13658d86f26f7ab6a5b42e5a67c8ad9d1a919ef89a35",
+      "bytes": 75960,
+      "dimensions": [
+        1800,
+        705
+      ]
+    }
+  ]
+}

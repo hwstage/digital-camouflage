@@ -86,3 +86,16 @@ that case is bookkeeping, not a predicted zero confidence. The center-inside
 candidate is a diagnostic; it can also belong to an overlapping person and needs
 visual review. A below-threshold edited image counts toward attack success only
 if its original image was detected.
+
+## Public example figures
+
+The [Experimental results](experimental-results.md) contains selected
+face-redacted comparisons. Redaction was applied after evaluation: boxes and
+scores refer to the unredacted experimental inputs. Re-evaluating a mosaiced
+image would be a different experiment.
+
+The public figures are listed by exact path and SHA-256 in
+`docs/assets/experiment-results/manifest.json`. The release check permits only
+those reviewed PNG files; unlisted photographs, raw API outputs and participant
+masks remain excluded. This manifest tracks the review decision and file
+integrity; it is not an automated guarantee of anonymization.

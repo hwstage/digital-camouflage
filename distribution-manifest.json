@@ -1,7 +1,7 @@
 {
   "format": "digital-camouflage-github-v1",
   "prepared_on": "2026-12-07",
-  "scope": "Source, tests, documentation, and aggregate research notes; no private images or model artifacts.",
+  "scope": "Source, tests, documentation, aggregate results, and reviewed example figures; real-photo figures are face-redacted. No raw private photo sets or model artifacts.",
   "files": [
     {
       "path": ".gitattributes",
@@ -20,13 +20,13 @@
     },
     {
       "path": "DISTRIBUTION.md",
-      "bytes": 1448,
-      "sha256": "76ff611ca8eeff3f081fa57949f76965f95a1d4a9aa541daca2e0b714aa09a56"
+      "bytes": 1888,
+      "sha256": "aaad91b7c616d3d8958a3d45ce2efb9efcfdc9fa0289766d7c2dbb591cabb583"
     },
     {
       "path": "README.md",
-      "bytes": 5243,
-      "sha256": "6eb68f87145265e4995889ddcc6e3898adce5b602538110bbfb4a9abc965ae4c"
+      "bytes": 5374,
+      "sha256": "db080c6d71419b210e8433130bd4fe006ab9251e416da3fea6efbcbf3add0674"
     },
     {
       "path": "THIRD_PARTY_NOTICES.md",
@@ -64,9 +64,74 @@
       "sha256": "d64e5d9e6269f4ead5272cbda2733bc46ecee8c44ca280e058f226453615ab9b"
     },
     {
+      "path": "docs/assets/experiment-results/advtiles-distance-patterns.png",
+      "bytes": 1124868,
+      "sha256": "b4c3ab76e1673252333ce462c62a8b8e777f629437ac65e4f993a69645afd102"
+    },
+    {
+      "path": "docs/assets/experiment-results/advtiles-distance-renders.png",
+      "bytes": 733227,
+      "sha256": "fbcf4e5bec579a7f3dbdb61b21d551a4e739c3c739feea72aca144f4220e6dea"
+    },
+    {
+      "path": "docs/assets/experiment-results/advtiles-selection-origins.png",
+      "bytes": 589714,
+      "sha256": "0f8f22b9aebce22d05bd006114f82f5bb62a5eb948aa914536062356f40d6bd1"
+    },
+    {
+      "path": "docs/assets/experiment-results/advtiles-three-seeds.png",
+      "bytes": 75960,
+      "sha256": "b9ca38936e94aac61efa13658d86f26f7ab6a5b42e5a67c8ad9d1a919ef89a35"
+    },
+    {
+      "path": "docs/assets/experiment-results/front-patch-renders.png",
+      "bytes": 2358105,
+      "sha256": "f72dec479a450f70ca4163b4b004c08d4a9cd54db86312d581fe0579d3f391da"
+    },
+    {
+      "path": "docs/assets/experiment-results/manifest.json",
+      "bytes": 4217,
+      "sha256": "3e05d6fc9b60d92d61ba917e84c21299cc519a1b732f755d0a691554f6c7e94f"
+    },
+    {
+      "path": "docs/assets/experiment-results/photo-10-14-context.png",
+      "bytes": 1919002,
+      "sha256": "4a6dfaaddca835ed66b22062bd0bd18d6d83df24adf3174cc4279fde8b43734f"
+    },
+    {
+      "path": "docs/assets/experiment-results/photo-mask-process.png",
+      "bytes": 1414182,
+      "sha256": "e2ebc07a0e3eba09475b960315b806d260962ece4fab9a9917f2fcd261a2e9d9"
+    },
+    {
+      "path": "docs/assets/experiment-results/photo-matched-10.png",
+      "bytes": 897309,
+      "sha256": "6b83ac46d5d7552c65f5d046a9606f477977d3b230066b895570f399513d4f9e"
+    },
+    {
+      "path": "docs/assets/experiment-results/photo-repeat-10.png",
+      "bytes": 1469497,
+      "sha256": "ad6df59e9e0bd4318b5210605e665908fa6fbac8787353fa51ae9fff9f6d79ce"
+    },
+    {
+      "path": "docs/assets/experiment-results/photo-repeat-14.png",
+      "bytes": 1490175,
+      "sha256": "86da21d4f257d6b4167d4f90c3ed16f114374e62203654887015ea91075ba2ea"
+    },
+    {
+      "path": "docs/assets/experiment-results/tcega-final-patterns.png",
+      "bytes": 2422318,
+      "sha256": "0849d86d51299cd48d3f0222414a8457afb7661cec88e6470845725c5e8d62be"
+    },
+    {
       "path": "docs/code-map.md",
       "bytes": 2004,
       "sha256": "9400441ba1c4b0a06772c0a6dc570cb13ef1d5125048eef4864ed0c2491d8d8a"
+    },
+    {
+      "path": "docs/experimental-results.md",
+      "bytes": 16209,
+      "sha256": "40c22a0183d112c622af0912263e92cc8cc064b7fb660a6f47b04e6aa6f0db1e"
     },
     {
       "path": "docs/experiments.md",
@@ -80,18 +145,23 @@
     },
     {
       "path": "docs/photo-workflow.md",
-      "bytes": 4029,
-      "sha256": "1a361013c671245583fcd78ae80ae88a97053ee93399492f274d4437ad423d61"
+      "bytes": 4674,
+      "sha256": "4f683dc397599cd0e8f0ba128f62084c8493fe2c41c6fcd0b8799b205c4a2752"
     },
     {
       "path": "docs/project-overview.md",
-      "bytes": 11327,
-      "sha256": "36f920005dd2f70a2869c20be367b7c72be7ef7228b9c435790353ad786e0ec8"
+      "bytes": 11468,
+      "sha256": "40f85b8dca97830c73668ff97ba949c3110d55f2ecd616856a76ccc79aeb1f68"
     },
     {
       "path": "docs/research-notes.md",
-      "bytes": 3752,
-      "sha256": "b3b8355982b704566a936dd4190eea2a8575da10e98f0540ea43ca8bb8c842e4"
+      "bytes": 3887,
+      "sha256": "d22a0437a49a5b46dc51a2ef289206e6ce3d8271f083fdc54be7a870f604545f"
+    },
+    {
+      "path": "docs/results/key-experiments.json",
+      "bytes": 37973,
+      "sha256": "2fe73c6e4019d803efa48d468da5d19db8460be5d87ef6a9bd5f707d392ddb1c"
     },
     {
       "path": "docs/results/photo-matched-input.json",
@@ -130,8 +200,8 @@
     },
     {
       "path": "scripts/check_release.py",
-      "bytes": 3487,
-      "sha256": "be425b5db31425ab516387faf3e48fcafc61e24452c6e55770a8948a41416434"
+      "bytes": 4577,
+      "sha256": "5b0135d342cc9483f73f54bd231f418edfd4ee9abaf417cd3000d37c3dd948a4"
     },
     {
       "path": "scripts/install_data.py",
@@ -655,8 +725,8 @@
     },
     {
       "path": "tests/test_release_policy.py",
-      "bytes": 1176,
-      "sha256": "9489ed34d7c4b514148db76d7193272bd7e7b9a6512a889171abf735683eb757"
+      "bytes": 2532,
+      "sha256": "2c95c7f4f426963da870759b747fe0df91aa014c6af08d51ee801db4ad2ca42f"
     },
     {
       "path": "tests/test_tcega.py",

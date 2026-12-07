@@ -63,7 +63,9 @@ anatomical errors. Those changes can affect YOLO scores independently of the
 learned pattern. A generated edit should therefore be checked for pattern fidelity
 and subject preservation before interpreting its detector output.
 
-Private photos, generated edits, and participant-specific masks are excluded from
-this release. The aggregate table is included without images or source paths.
+Raw participant photos, complete generated-edit sets and participant-specific
+masks are excluded from this release. Selected face-redacted comparison figures
+are included in the [Experimental results](experimental-results.md), alongside
+texture examples, synthetic renders and numerical tables.
 The digital-uniform control was exploratory and belongs in an appendix rather
 than the main method comparison. The group-photo presentation demo is omitted.

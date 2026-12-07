@@ -186,9 +186,11 @@ research files were preserved. Published boxes and confidence values must be
 read as results from the unredacted inputs; mosaicing changes an image and can
 change detector output.
 
-This GitHub repository contains source code, documentation and aggregate results.
-Participant photographs, generated edits, masks and the separate redacted image
-archives are not included. The group-photo presentation demo is outside the
+This GitHub repository contains source code, documentation, aggregate results and
+reviewed example figures in the [Experimental results](experimental-results.md).
+Selected real-photo comparisons are face-redacted. Raw participant photographs,
+full generated-edit sets, masks and separate redacted image archives are not
+included. The group-photo presentation demo is outside the
 research comparison. The exploratory digital-pattern control belongs in the
 appendix, and the discarded fabric-photo control is not part of the comparison.
 

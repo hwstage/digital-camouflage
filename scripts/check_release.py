@@ -7,6 +7,8 @@ runtime directories. This is a focused release check, not a general secret scann
 
 from __future__ import annotations
 
+import hashlib
+import json
 import re
 from pathlib import Path
 import subprocess
@@ -54,6 +56,29 @@ PATTERNS = {
 }
 
 
+def reviewed_figure(path, root):
+    """Allow only the exact PNGs reviewed for the public results report."""
+    folder = root / "docs/assets/experiment-results"
+    if path.parent != folder or path.suffix.lower() != ".png":
+        return False
+    try:
+        manifest = json.loads((folder / "manifest.json").read_text(encoding="utf-8"))
+        relative = path.relative_to(root).as_posix()
+        records = [r for r in manifest["files"] if r["path"] == relative]
+        if len(records) != 1:
+            return False
+        content = path.read_bytes()
+        row = records[0]
+        return (
+            content.startswith(b"\x89PNG\r\n\x1a\n")
+            and len(content) == row["bytes"]
+            and hashlib.sha256(content).hexdigest() == row["sha256"]
+            and row["kind"] in {"texture", "chart", "synthetic_render", "redacted_photo_figure"}
+        )
+    except (OSError, ValueError, KeyError, TypeError):
+        return False
+
+
 def candidates(root=ROOT):
     if (root / ".git").exists():
         result = subprocess.run(
@@ -78,9 +103,10 @@ def inspect(path, root=ROOT):
     errors = []
     if path.is_symlink():
         return ["symlink"]
+    approved_image = reviewed_figure(path, root)
     if (
         any(part in RUNTIME for part in relative.parts)
-        or path.suffix.lower() in BINARY
+        or (path.suffix.lower() in BINARY and not approved_image)
         or (
             relative.parts[0] in {"data", "weights"}
             and relative.as_posix() not in {"data/README.md", "weights/README.md"}
@@ -93,6 +119,8 @@ def inspect(path, root=ROOT):
         errors.append("credential file")
     if path.stat().st_size > 5 * 1024**2:
         return errors + ["file larger than 5 MiB"]
+    if approved_image:
+        return errors
     try:
         content = path.read_text(encoding="utf-8-sig")
     except UnicodeDecodeError:
@@ -112,7 +140,7 @@ def main():
         print(f"{path}: {', '.join(issues)}")
     if findings:
         raise SystemExit(f"Release check failed: {len(findings)} file(s)")
-    print(f"Checked {len(files)} source/documentation files; no release-policy findings.")
+    print(f"Checked {len(files)} publication files; no release-policy findings.")
 
 
 if __name__ == "__main__":

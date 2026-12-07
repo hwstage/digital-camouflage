@@ -1,9 +1,16 @@
 # Release contents
 
 This tree is prepared for a source-code GitHub repository. It contains code,
-tests, installation scripts, public input revisions, split metadata, and English
-documentation. It does not include datasets, model weights, checkpoints, private
-photographs, generated edits, API logs, or credentials.
+tests, installation scripts, public input revisions, split metadata, English
+documentation and selected figures for the experimental results report. It does
+not include datasets, model weights, checkpoints, raw participant photographs,
+full generated-edit sets, API logs or credentials.
+
+The figure manifest at `docs/assets/experiment-results/manifest.json` identifies
+the reviewed textures, synthetic renders, chart and face-redacted photo figures.
+The release checker allows these exact PNG hashes only; other image files are
+rejected. Photo redaction was performed after evaluation, so displayed detector
+scores refer to the original experimental inputs.
 
 The original research workspace is retained separately. Date-specific reporting
 and presentation scripts are not part of the public entry points. Historical
