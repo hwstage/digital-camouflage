@@ -90,33 +90,33 @@
     },
     {
       "path": "docs/assets/experiment-results/manifest.json",
-      "bytes": 4217,
-      "sha256": "3e05d6fc9b60d92d61ba917e84c21299cc519a1b732f755d0a691554f6c7e94f"
+      "bytes": 4897,
+      "sha256": "8ae17940b5e5203a54af1cb04502e03dc2f74a373f63d1a093a82f4c802a2818"
     },
     {
       "path": "docs/assets/experiment-results/photo-10-14-context.png",
-      "bytes": 1919002,
-      "sha256": "4a6dfaaddca835ed66b22062bd0bd18d6d83df24adf3174cc4279fde8b43734f"
+      "bytes": 1678387,
+      "sha256": "0d0ac14c8602523d3ba70fe153ca804c2ee19d15fa47152c508dd8720b0f6cc0"
     },
     {
       "path": "docs/assets/experiment-results/photo-mask-process.png",
-      "bytes": 1414182,
-      "sha256": "e2ebc07a0e3eba09475b960315b806d260962ece4fab9a9917f2fcd261a2e9d9"
+      "bytes": 1116104,
+      "sha256": "94769d8d5e7eac1d6eb05125b248529b38aea16f7ae19c3fd75c274bbd222636"
     },
     {
       "path": "docs/assets/experiment-results/photo-matched-10.png",
-      "bytes": 897309,
-      "sha256": "6b83ac46d5d7552c65f5d046a9606f477977d3b230066b895570f399513d4f9e"
+      "bytes": 810734,
+      "sha256": "863a231a343104676dbf27d8cc73d56875db1c922be534297c245e6398aaa296"
     },
     {
       "path": "docs/assets/experiment-results/photo-repeat-10.png",
-      "bytes": 1469497,
-      "sha256": "ad6df59e9e0bd4318b5210605e665908fa6fbac8787353fa51ae9fff9f6d79ce"
+      "bytes": 1298082,
+      "sha256": "97c47b08f09774732a3bcdac52ca92bdae1e20bee1aa2209cd633f1e52bb7662"
     },
     {
       "path": "docs/assets/experiment-results/photo-repeat-14.png",
-      "bytes": 1490175,
-      "sha256": "86da21d4f257d6b4167d4f90c3ed16f114374e62203654887015ea91075ba2ea"
+      "bytes": 1318431,
+      "sha256": "211609ac9345bc7ef7388a76b9d122e1e9ad33297819e4fe8c17f27964f2d1ca"
     },
     {
       "path": "docs/assets/experiment-results/tcega-final-patterns.png",
@@ -130,8 +130,8 @@
     },
     {
       "path": "docs/experimental-results.md",
-      "bytes": 16209,
-      "sha256": "40c22a0183d112c622af0912263e92cc8cc064b7fb660a6f47b04e6aa6f0db1e"
+      "bytes": 16277,
+      "sha256": "53371ef2127052899937562498b70318f77b3bd603ebec68c4b464978820aff2"
     },
     {
       "path": "docs/experiments.md",

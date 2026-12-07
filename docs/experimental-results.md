@@ -180,8 +180,9 @@ placement, folds or shading inside it.
 
 All real-photo figures below are **face-redacted publication copies**. The boxes
 and confidence values were computed **before** redaction. The detector was not
-rerun on the mosaiced pictures. Archived Korean figure labels are retained;
-the captions explain the panel order in English.
+rerun on the mosaiced pictures. Figure titles, panel labels and legends are
+in English. The reviewed image panels, detector boxes and confidence values
+are unchanged from the archived results.
 
 ![Original frames, clothing segmentation drafts and reviewed final masks](assets/experiment-results/photo-mask-process.png)
 
