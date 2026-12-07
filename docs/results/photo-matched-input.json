@@ -1,0 +1,26 @@
+{
+  "study": "Matched-input generated-photo comparison",
+  "total_photos": 42,
+  "eligible_originals": 41,
+  "source_sha256": "053063c1f37613e54c679ef0236dce99fa155fe74e2c18a9223fae9d619b1bd2",
+  "confidence_threshold": 0.5,
+  "target_match_iou": 0.5,
+  "independent_subjects": 1,
+  "generated_edits_not_physical_clothing": true,
+  "methods": {
+    "advtiles": {
+      "below_threshold": 3,
+      "rate": 0.07317073170731707,
+      "unmatched_targets": 0,
+      "partial_candidates_above_threshold": 0,
+      "excluding_partial_candidates": 3
+    },
+    "tcega": {
+      "below_threshold": 28,
+      "rate": 0.6829268292682927,
+      "unmatched_targets": 12,
+      "partial_candidates_above_threshold": 2,
+      "excluding_partial_candidates": 26
+    }
+  }
+}

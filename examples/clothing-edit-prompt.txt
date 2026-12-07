@@ -1,0 +1,5 @@
+Image 1 is the photograph to edit. Image 2 is the reference texture for the upper garment. Image 3 is the reference texture for the trousers.
+
+Edit only the designated person's visible clothing within the supplied mask. Transfer each reference texture as faithfully as possible, preserving its colors, motif shapes, relative arrangement, repetition, and fine detail. Use each reference canvas as supplied; do not add extra tiling or redesign it. Follow the existing cloth folds, seams, and lighting.
+
+Preserve the person's face, hair, hands, body proportions, pose, shoes, and accessories. Preserve the background and other people. Keep foreground occluders in place and do not invent hidden limbs or fabric. Do not add symbols, lettering, logos, or a different outfit.

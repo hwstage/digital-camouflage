@@ -1,0 +1,44 @@
+# Local environments and build products
+.venv/
+venv/
+.cache/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+build/
+dist/
+tmp/
+output/
+outputs/
+*.log
+
+# Data, model weights, generated inputs, and private photos
+data/*
+!data/README.md
+weights/*
+!weights/README.md
+third_party/
+private/
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.onnx
+*.tar
+*.tar.gz
+*.zip
+
+# Credentials and machine-specific configuration
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+id_rsa*
+id_ed25519*
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

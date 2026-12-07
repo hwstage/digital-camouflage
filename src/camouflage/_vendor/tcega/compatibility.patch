@@ -1,0 +1,122 @@
+--- upstream/tps_grid_gen.py
++++ vendored/tps_grid_gen.py
+@@ -5,12 +5,12 @@
+ from torch.autograd import Variable
+ 
+ def grid_sample(input, grid, canvas = None):
+-    output = F.grid_sample(input, grid)
++    output = F.grid_sample(input, grid, align_corners=False)
+     if canvas is None:
+         return output
+     else:
+         input_mask = Variable(input.data.new(input.size()).fill_(1))
+-        output_mask = F.grid_sample(input_mask, grid)
++        output_mask = F.grid_sample(input_mask, grid, align_corners=False)
+         padded_output = output * output_mask + canvas * (1 - output_mask)
+         return padded_output
+ 
+--- upstream/utils.py
++++ vendored/utils.py
+@@ -2,7 +2,7 @@
+ from PIL import Image
+ import torch
+ import torch.nn.functional as F
+-from yolo2 import utils
++from .yolo2 import utils
+ 
+ def truths_length(truths):
+     for i in range(len(truths)):
+@@ -88,7 +88,7 @@
+ def random_crop(cloth, crop_size, pos=None, crop_type=None, fill=0):
+     w = cloth.shape[2]
+     h = cloth.shape[3]
+-    if crop_size is 'equal':
++    if crop_size == 'equal':
+         crop_size = [w, h]
+     if crop_type is None:
+         d_w = w - crop_size[0]
+--- upstream/yolo2/load_data.py
++++ vendored/yolo2/load_data.py
+@@ -14,7 +14,7 @@
+ from PIL import Image
+ from torch.utils.data import Dataset
+ from torchvision import transforms
+-from median_pool import MedianPool2d
++from ..median_pool import MedianPool2d
+ 
+ # print('starting test read')
+ # im = Image.open('data/horse.jpg').convert('RGB')
+@@ -204,11 +204,11 @@
+ 
+         # add pooling
+         #adv_patch = F.conv2d(adv_patch.unsqueeze(0),self.kernel,padding=(2,2))
+-        if pooling is 'median':
++        if pooling == 'median':
+             adv_patch = self.medianpooler(adv_patch)
+-        elif pooling is 'avg':
++        elif pooling == 'avg':
+             adv_patch = F.avg_pool2d(adv_patch, 7, 3)
+-        elif pooling is 'gauss':
++        elif pooling == 'gauss':
+             adv_patch = F.conv2d(adv_patch, self.kernel, padding=2)
+         elif pooling is not None:
+             raise ValueError
+@@ -332,11 +332,11 @@
+         theta[:, 1, 2] = -tx * sin / scale + ty * cos / scale
+ 
+         # b_sh = adv_batch.shape
+-        # grid = F.affine_grid(theta, adv_batch.shape)
+-        grid = F.affine_grid(theta, [SBS, C, img_size, img_size])
+-
+-        adv_batch_t = F.grid_sample(adv_batch, grid)
+-        msk_batch_t = F.grid_sample(msk_batch.to(adv_batch), grid)
++        # grid = F.affine_grid(theta, adv_batch.shape, align_corners=False)
++        grid = F.affine_grid(theta, [SBS, C, img_size, img_size], align_corners=False)
++
++        adv_batch_t = F.grid_sample(adv_batch, grid, align_corners=False)
++        msk_batch_t = F.grid_sample(msk_batch.to(adv_batch), grid, align_corners=False)
+ 
+ 
+         '''
+--- upstream/yolo2/utils.py
++++ vendored/yolo2/utils.py
+@@ -8,7 +8,11 @@
+ from torch.autograd import Variable
+ 
+ import struct  # get_image_size
+-import imghdr  # get_image_size
++# imghdr was removed in Python 3.13; use Pillow format detection.
++def _image_format(fname):
++    with Image.open(fname) as image:
++        return image.format.lower()
++
+ import torchvision
+ import tqdm
+ 
+@@ -465,7 +469,7 @@
+     output = output.view(5 + num_classes, batch * num_anchors * h * w)
+     # grid_x = torch.linspace(0, w-1, w).repeat(h,1).repeat(batch*num_anchors, 1, 1).view(batch*num_anchors*h*w).to(output)
+     # grid_y = torch.linspace(0, h-1, h).repeat(w,1).t().repeat(batch*num_anchors, 1, 1).view(batch*num_anchors*h*w).to(output)
+-    grid_y, grid_x = torch.meshgrid([torch.arange(w, device=device), torch.arange(h, device=device)])
++    grid_y, grid_x = torch.meshgrid([torch.arange(w, device=device), torch.arange(h, device=device)], indexing='ij')
+     grid_x = grid_x.repeat(batch * num_anchors, 1, 1).flatten()
+     grid_y = grid_y.repeat(batch * num_anchors, 1, 1).flatten()
+     xs = torch.sigmoid(output[0]) + grid_x
+@@ -799,14 +803,14 @@
+         head = fhandle.read(24)
+         if len(head) != 24:
+             return
+-        if imghdr.what(fname) == 'png':
++        if _image_format(fname) == 'png':
+             check = struct.unpack('>i', head[4:8])[0]
+             if check != 0x0d0a1a0a:
+                 return
+             width, height = struct.unpack('>ii', head[16:24])
+-        elif imghdr.what(fname) == 'gif':
++        elif _image_format(fname) == 'gif':
+             width, height = struct.unpack('<HH', head[6:10])
+-        elif imghdr.what(fname) == 'jpeg' or imghdr.what(fname) == 'jpg':
++        elif _image_format(fname) == 'jpeg' or _image_format(fname) == 'jpg':
+             try:
+                 fhandle.seek(0)  # Read 0xff next
+                 size = 2

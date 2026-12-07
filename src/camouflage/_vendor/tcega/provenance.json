@@ -1,0 +1,98 @@
+{
+  "source": "https://github.com/WhoTHU/Adversarial_Texture",
+  "commit": "87553e84d21a1ce707d2cd89ffb2a8db32753757",
+  "archive_sha256": "588238d634ad6a487f7f05aaad460f91cc9e5aa81a594a556893cd2e392a6b4e",
+  "files": [
+    {
+      "path": "generator_dim.py",
+      "upstream_git_blob_sha1": "054ec7e6f03cfbef023b14786627e84cd581e21b",
+      "upstream_sha256": "5b542214bac0ed18e42f0225ca4c8e62f05314ae4d0f12739e448139b455fc79",
+      "local_sha256": "5b542214bac0ed18e42f0225ca4c8e62f05314ae4d0f12739e448139b455fc79",
+      "modified": false
+    },
+    {
+      "path": "median_pool.py",
+      "upstream_git_blob_sha1": "52da7b7e085c11f96269f9ecfd882286228dc867",
+      "upstream_sha256": "7bf208ec311a839e082d78d90bd96842941722731fc63c27f0067cddf8a29aa6",
+      "local_sha256": "7bf208ec311a839e082d78d90bd96842941722731fc63c27f0067cddf8a29aa6",
+      "modified": false
+    },
+    {
+      "path": "tps_grid_gen.py",
+      "upstream_git_blob_sha1": "0e2fadb97e25807f5df54531c4d3bb4e916362d0",
+      "upstream_sha256": "4ac06d667b35df21c82e1453504d8dc52bfd0ef5ca1e3fe3c6842c96f3e72582",
+      "local_sha256": "7deb1bfe3dc96717abb2235e8efcc123169b25fa7df36cf539b56d25441ddd53",
+      "modified": true
+    },
+    {
+      "path": "utils.py",
+      "upstream_git_blob_sha1": "816f5a796abd0e3f2138a3283d1dbcfd81cc497e",
+      "upstream_sha256": "824415d7ff475a394e801fb89a79e40ae66a78536c3d79bdf350859c76225c97",
+      "local_sha256": "af744d2c34fe14f8aaf495054e94a54df4f8bd509562ec5911d1c22ffe5477fc",
+      "modified": true
+    },
+    {
+      "path": "yolo2/__init__.py",
+      "upstream_git_blob_sha1": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "upstream_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "local_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "modified": false
+    },
+    {
+      "path": "yolo2/cfg.py",
+      "upstream_git_blob_sha1": "ed0cbbeb97a18575efa5ebc04889b61e91252f51",
+      "upstream_sha256": "d4f72f1ae50a020ad89bcea7dd72a059ea61e958b0df6036c565bd7a5d30f8ce",
+      "local_sha256": "d4f72f1ae50a020ad89bcea7dd72a059ea61e958b0df6036c565bd7a5d30f8ce",
+      "modified": false
+    },
+    {
+      "path": "yolo2/darknet.py",
+      "upstream_git_blob_sha1": "4efb15349ad5d2151ab76d7332c0d9f6ad6d50cb",
+      "upstream_sha256": "e98940df62b91b41518d813ca04b1b1f72210ca44a60c3a392e190d6af299e92",
+      "local_sha256": "e98940df62b91b41518d813ca04b1b1f72210ca44a60c3a392e190d6af299e92",
+      "modified": false
+    },
+    {
+      "path": "yolo2/load_data.py",
+      "upstream_git_blob_sha1": "96d36c7180d1c0b23a194259602df483039bb911",
+      "upstream_sha256": "792376d6af0fece3b60600ff6c8e5c0e8e814a4b6ab8e0d66a1fa96d8f0674bf",
+      "local_sha256": "e8c420c2797d3dea9e73cff09181ef69dc0417e67fc4e6447b7d72d525073235",
+      "modified": true
+    },
+    {
+      "path": "yolo2/region_loss.py",
+      "upstream_git_blob_sha1": "50b7a410c537096e5d45a59c109e126a20ff52b1",
+      "upstream_sha256": "c2d6d6675f6364598d66e7f8cd9918050d31ebe972abd2dc607034189a8c1bb4",
+      "local_sha256": "c2d6d6675f6364598d66e7f8cd9918050d31ebe972abd2dc607034189a8c1bb4",
+      "modified": false
+    },
+    {
+      "path": "yolo2/utils.py",
+      "upstream_git_blob_sha1": "56b52959fe46de664678f4ad8a33b034376b8aff",
+      "upstream_sha256": "f8b8927b9b542dd79c7831270a9d97b1f5819d7f98b2a935366f356ef17c8d55",
+      "local_sha256": "9bdd26ef8f95fb8d71ed6b23101926e21da24d109aa4eb1cdb267ae6f9e73897",
+      "modified": true
+    },
+    {
+      "path": "data/models/yolov2.cfg",
+      "upstream_git_blob_sha1": "2a0cd98fbd07c94aa0840c528a12b1b60a004928",
+      "upstream_sha256": "57d85d77262c840b56ad5418faae4950d9c7727e0192fb70618eeaac26a19817",
+      "local_sha256": "57d85d77262c840b56ad5418faae4950d9c7727e0192fb70618eeaac26a19817",
+      "modified": false
+    },
+    {
+      "path": "LICENSE",
+      "upstream_git_blob_sha1": "413315f5e771910f65b5c216dfeed7af8032fc34",
+      "upstream_sha256": "395427babb30f005115d1497fe5992daf65fc271df6c29444134eece14b3df54",
+      "local_sha256": "395427babb30f005115d1497fe5992daf65fc271df6c29444134eece14b3df54",
+      "modified": false
+    }
+  ],
+  "compatibility_notes": [
+    "Package-relative imports; no global sys.path mutation",
+    "String equality instead of identity for pooling/crop options",
+    "Python 3.13 removed imghdr; optional image format helper uses Pillow",
+    "Explicit align_corners=False and meshgrid indexing=ij preserve PyTorch 1.7 defaults",
+    "Original detector decoding, NMS, texture generator and transformations retained"
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "lllyasviel/control_v11p_sd15_canny": "115a470d547982438f70198e353a921996e2e819",
+  "lllyasviel/control_v11f1p_sd15_depth": "539f99181d33db39cf1af2e517cd8056785f0a87",
+  "lllyasviel/control_v11p_sd15_seg": "210682041b41097834006a910b8773f423343900",
+  "Intel/dpt-hybrid-midas": "11eaf7a1cf4bd70740697dbc216f98980c0aeb03",
+  "nvidia/segformer-b0-finetuned-ade-512-512": "489d5cd81a0b59fab9b7ea758d3548ebe99677da",
+  "stablediffusionapi/realistic-vision-v51": "19e3643d7d963c156d01537188ec08f0b79a514a",
+  "lllyasviel/ic-light": "9cad1878695f546a7fb9eaca14e2a89131ba5ffe"
+}

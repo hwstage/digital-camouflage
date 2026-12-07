@@ -1,0 +1,40 @@
+# Native Windows/RTX 5060 8GB starting configuration. Main training is opt-in.
+seed: 42
+device: cuda:0
+image_size: 640
+batch_size: 1
+num_workers: 0
+cpu_threads: 4
+data_root: data
+weights: weights/yolo11n.pt
+annotations_path: null
+output_root: outputs
+patch:
+  grid_size: 16
+  patch_size: 128
+  palette: ["#29372B", "#566447", "#8A8B65", "#B8AF83"]
+  temperature: 1.0
+  hard: true
+  opacity: 1.0
+  min_box_size: 24
+train:
+  learning_rate: 0.03
+  max_steps: 2000
+  validate_every: 100
+  validation_limit: null
+  grad_clip: 5.0
+  tv_weight: 0.01
+  loss_topk: 20
+  # FP16 produced NaN gradients on the full training split; use verified FP32.
+  amp: false
+  eot:
+    rotation_degrees: 8.0
+    scale_range: [0.9, 1.05]
+    brightness: 0.05
+    contrast_range: [0.9, 1.1]
+eval:
+  confidence_threshold: 0.25
+  match_iou: 0.5
+  nms_iou: 0.7
+  prediction_floor: 0.001
+  max_detections: 100

@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "reviewer": "Codex visual inspection of numbered contact sheets, 2026-11-17",
+  "criteria": "Urban: outdoor built streets/plazas/courtyards. Forest v1: OPEDD woodland recreation clearing and forest edge (not dense forest). Farmland, construction and open meadow scenes excluded. Unlisted images excluded, not automatically classified.",
+  "grouping_limit": "OPEDD v1 uses held-out camera views inside the SAME woodland clearing, with recurring people. Visual view groups prevent adjacent same-view frames crossing splits but DO NOT provide site/identity independence. Mobima is a separate small external challenge.",
+  "inria": [
+    {"partition": "train", "indices": [[0,5]], "group": "street_dance", "split": "train"},
+    {"partition": "train", "indices": [[37,38]], "group": "milan_crossing", "split": "train"},
+    {"partition": "train", "indices": [[42,47]], "group": "milan_cathedral", "split": "train"},
+    {"partition": "train", "indices": [[51,56],[58,59],[61,91]], "group": "venice_streets_square", "split": "train"},
+    {"partition": "train", "indices": [[93,101]], "group": "paris_concorde", "split": "train"},
+    {"partition": "train", "indices": [[107,109]], "group": "paris_louvre", "split": "train"},
+    {"partition": "train", "indices": [[110,111]], "group": "paris_riverside", "split": "train"},
+    {"partition": "train", "indices": [[112,114]], "group": "paris_notredame", "split": "train"},
+    {"partition": "train", "indices": [[115,121]], "group": "paris_fountain", "split": "train"},
+    {"partition": "train", "indices": [[122,123]], "group": "paris_courtyard", "split": "train"},
+    {"partition": "train", "indices": [[129,136]], "group": "paris_viewpoint_night_street", "split": "train"},
+    {"partition": "train", "indices": [[143,147]], "group": "evening_street", "split": "train"},
+    {"partition": "train", "indices": [[211,225]], "group": "tram_shopping_street", "split": "val"},
+    {"partition": "train", "indices": [[268,271],[274,287]], "group": "prague_street_courtyard", "split": "val"},
+    {"partition": "test", "indices": [[76,84],[93,94],[97,99],[101,110],[114,128],[132,136],[138,139],[142,143]], "group": "test_oldtown_streets", "split": "test"},
+    {"partition": "test", "indices": [[87,91],[95,96],[130,131],[137,137]], "group": "test_residential_streets", "split": "test"}
+  ],
+  "opedd": [
+    {"indices": [[91,168]], "group": "woodland_clearing_bench_view", "split": "train"},
+    {"indices": [[1,90]], "group": "woodland_clearing_stonewall_view", "split": "val"},
+    {"indices": [[169,272]], "group": "woodland_edge_sign_grass_view", "split": "test"}
+  ]
+}
