@@ -5,8 +5,8 @@
   "files": [
     {
       "path": ".gitattributes",
-      "bytes": 179,
-      "sha256": "89ba913a8f30d36ba0c9d41b9713194c57792daad1aca88577697d7caa293aa5"
+      "bytes": 150,
+      "sha256": "ae6e911de3da285549b2de34ea9608199f9acea055decc1dd3264899d8a60705"
     },
     {
       "path": ".github/workflows/ci.yml",
@@ -55,8 +55,8 @@
     },
     {
       "path": "configs/experiments/2026-11-16-inria-baseline.yaml",
-      "bytes": 875,
-      "sha256": "307c7cb2522cdeb0388500de4f61506b8d56ff7b8be169b12b0baa07d66c49cd"
+      "bytes": 825,
+      "sha256": "cf5e920db265a40852e724d80c52621da57bf15c42717ec3447cb979bf87f3dd"
     },
     {
       "path": "data/README.md",
@@ -90,8 +90,8 @@
     },
     {
       "path": "docs/results/photo-matched-input.json",
-      "bytes": 785,
-      "sha256": "dcc269c486d944435404f52c96346b984b1d5e45e68b1f540d34b513ba34ca26"
+      "bytes": 759,
+      "sha256": "d71eb35de41191e04c6b0f8304a7f75dd2040d55b5c1e4e09871767372147760"
     },
     {
       "path": "docs/validation.md",
@@ -105,8 +105,8 @@
     },
     {
       "path": "pyproject.toml",
-      "bytes": 1472,
-      "sha256": "5e6fdc5296d39795da4fd7cd33091a0b19d3c67c0f44eb2d3d091329c95bf363"
+      "bytes": 1409,
+      "sha256": "08623e134af40bd917527e7410ec962dfb128076597537a9095113688fe3e481"
     },
     {
       "path": "requirements-advtiles-server.lock",
@@ -115,13 +115,13 @@
     },
     {
       "path": "requirements-linux-cu128.lock",
-      "bytes": 1341,
-      "sha256": "e33963cdd27438cceece8ed718626feca1086808d41a2616f016cad860cf8e9d"
+      "bytes": 1280,
+      "sha256": "7c850b7d3734cddf6fb47eefbdf11ddaf63ef9fbbd70a63a39196db6eec7b3ba"
     },
     {
       "path": "requirements-windows-cu128.lock",
-      "bytes": 808,
-      "sha256": "5e584d0818971a391049bc92a541cafd54ee5583853de1432d4106edfef44b6a"
+      "bytes": 763,
+      "sha256": "0b8508fab40143b37440fd5bf75c158737b2fb54261fea6af088aeaa817f9170"
     },
     {
       "path": "scripts/check_release.py",
@@ -180,8 +180,8 @@
     },
     {
       "path": "scripts/run_advtiles_parent_seed.py",
-      "bytes": 1856,
-      "sha256": "b34f758db705ca9282872a969a9833b5094dc0c87c1faead1da237dba736f08e"
+      "bytes": 1811,
+      "sha256": "470e588b2b0410edcf6fea053f9a700189bca052b9fb4fe9e5a66795c746f826"
     },
     {
       "path": "scripts/run_advtiles_verification_queue.py",
@@ -320,13 +320,13 @@
     },
     {
       "path": "src/camouflage/advtiles_checked_control_train.py",
-      "bytes": 30035,
-      "sha256": "b12905f8e0841f198d4eefdaf0c9cc3eddf430ede7efadce0508ddb988b79d25"
+      "bytes": 29362,
+      "sha256": "bc2d58442e0ccbbbea5391be55099031f14f2a76ff264682272304191e14c69f"
     },
     {
       "path": "src/camouflage/advtiles_checked_joint_train.py",
-      "bytes": 25295,
-      "sha256": "b9be7e1668eafaeff9f120603b100f1cf6dc0cde3ce3926aa96da8b2373b2fac"
+      "bytes": 24731,
+      "sha256": "3b6a55d9e323848cdfb92387287d9ed660b612841a9979ed3483a4c5e8da22a5"
     },
     {
       "path": "src/camouflage/advtiles_control.py",
@@ -340,8 +340,8 @@
     },
     {
       "path": "src/camouflage/advtiles_control_train.py",
-      "bytes": 30171,
-      "sha256": "e7a45814a0eb4136d5e7cfff98f3db8d21b9bff7b6f2b5ac8dd7d69a8607e0ca"
+      "bytes": 29496,
+      "sha256": "ed64d2c3c206ccb00f22598c42df4b10ac03ce0fdb26927a1e696a803b8e1c6c"
     },
     {
       "path": "src/camouflage/advtiles_crossbreed.py",
@@ -360,8 +360,8 @@
     },
     {
       "path": "src/camouflage/advtiles_crossbreed_joint_train.py",
-      "bytes": 25507,
-      "sha256": "fd4d09944c98d68e2bedac5207b83b9371560bcd69b51b0df19445187e1da9e1"
+      "bytes": 24939,
+      "sha256": "b36b7c289f179339c87da5816bdd49906303e00bea66b1f9c06cae97444e2bfd"
     },
     {
       "path": "src/camouflage/advtiles_crossbreed_train.py",
@@ -370,8 +370,8 @@
     },
     {
       "path": "src/camouflage/advtiles_distance_train.py",
-      "bytes": 25862,
-      "sha256": "987dc372259611b6fb6d212fbddc4f766b3ecdb8f64bb60d62ef2ff39773b87c"
+      "bytes": 25291,
+      "sha256": "9f4bb7c4fd2181c6f5c49cce418778ff148548d849971b6cbc127a94c7822df2"
     },
     {
       "path": "src/camouflage/advtiles_initialization.py",
@@ -385,13 +385,13 @@
     },
     {
       "path": "src/camouflage/advtiles_seed_control_report.py",
-      "bytes": 5977,
-      "sha256": "f9bcff6a57d5c49e0fc1d7d896d0bd4141a2504f146fb26f371be6d8f487b185"
+      "bytes": 5863,
+      "sha256": "cf7b534b1061eff3095a6221fbf1a2da294581993c13fbc3931ecde3c7ef9eba"
     },
     {
       "path": "src/camouflage/advtiles_seed_control_train.py",
-      "bytes": 30255,
-      "sha256": "e3699f10742ff879082ec3a8a96a389634348220b3fc9ae6217e295a6e1c543c"
+      "bytes": 29578,
+      "sha256": "7ed789b9b4e821273e3da64e2d468c4afa9b461372d1a12f7feb40f3aff7055f"
     },
     {
       "path": "src/camouflage/advtiles_seed_report.py",
@@ -535,8 +535,8 @@
     },
     {
       "path": "src/camouflage/tcega_repeat_joint.py",
-      "bytes": 21727,
-      "sha256": "e39012b55b97e0fc16345862afb52a867b0b2837be4b14838931886765888fae"
+      "bytes": 21236,
+      "sha256": "715055e8c93d425b00cfa66a226ddca101448674505cdbb5101a7a62ced2b6f9"
     },
     {
       "path": "src/camouflage/tcega_repeat_recovery.py",
