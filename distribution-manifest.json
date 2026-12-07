@@ -25,8 +25,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 5084,
-      "sha256": "81792dc3492c9dbd1fe2cddcffb6889ba96300b5c75abffb9e0a1ebbe1c9a53a"
+      "bytes": 5243,
+      "sha256": "6eb68f87145265e4995889ddcc6e3898adce5b602538110bbfb4a9abc965ae4c"
     },
     {
       "path": "THIRD_PARTY_NOTICES.md",
@@ -82,6 +82,11 @@
       "path": "docs/photo-workflow.md",
       "bytes": 4029,
       "sha256": "1a361013c671245583fcd78ae80ae88a97053ee93399492f274d4437ad423d61"
+    },
+    {
+      "path": "docs/project-overview.md",
+      "bytes": 11327,
+      "sha256": "36f920005dd2f70a2869c20be367b7c72be7ef7228b9c435790353ad786e0ec8"
     },
     {
       "path": "docs/research-notes.md",

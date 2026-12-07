@@ -6,6 +6,9 @@ pipeline to study distance-specific patterns, tile selection, and joint refineme
 A separate photo-editing study tested how these patterns behave when transferred
 to clothing in real photographs.
 
+**Read the [Project overview](docs/project-overview.md)** for the complete method
+sequence, evaluation rules, photo-study limitations and publication policy.
+
 The detector weights stay unchanged during pattern training. The trainable
 variables are the texture generator, latent code, tile parameters, or tile
 selectors, depending on the experiment.
