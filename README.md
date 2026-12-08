@@ -95,17 +95,7 @@ The presentation, docs and code use different names for the same AdvTiles steps:
 | 공동 학습 | joint selection and shape refinement | `advtiles_crossbreed_joint*.py` |
 | 강화된 기준 모델 | full-range continuation | `advtiles_control*.py`, `advtiles_seed_control*.py` |
 
-```mermaid
-flowchart LR
-    A[Data and labels] --> B[Pattern training]
-    B --> C[2D patch or 3D garment rendering]
-    C --> D[Detection evaluation]
-    B --> E[Reference textures]
-    F[Photos and reviewed garment masks] --> G[External image editing]
-    E --> G
-    G --> H[Restore pixels outside the mask]
-    H --> I[Paired photo evaluation]
-```
+![Digital Camouflage pipeline: TC-EGA and AdvTiles patterns are trained, applied as 2D patches or 3D garment textures and evaluated with YOLOv2 and YOLOv5s; in a separate photo study, reference textures and garment masks go to an image editor, pixels outside the mask are restored, and the photo is evaluated](docs/assets/experiment-results/pipeline-overview.png)
 
 ## Start here
 
