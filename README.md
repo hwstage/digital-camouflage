@@ -1,5 +1,6 @@
-<img width="100%" alt="Digital Camouflage_ 익명화된 탐지 평가" src="https://github.com/user-attachments/assets/3fd2335c-aa1b-402c-8fb0-e9513bcefe0c" />
+<img width="100%" alt="Digital Camouflage: adversarial clothing patterns for person detection. AdvTiles shirt and trouser textures, TC-EGA textures, and an escalator photo before and after a pattern edit with person boxes" src="https://github.com/user-attachments/assets/3fd2335c-aa1b-402c-8fb0-e9513bcefe0c" />
 
+BOAZ Mini Project 2 · *월리를 못 찾아라!* · 송현우, 이수빈, 전혜린, 한정재
 
 Research code for learning clothing patterns that reduce person detection.
 We started with TC-EGA texture optimization, then implemented an AdvTiles-style
@@ -20,6 +21,61 @@ This is a research implementation, not an official AdvTiles release. Some detail
 were unavailable in the paper or public code and were implemented locally. The
 photo edits are generated images, not tests of manufactured clothing.
 
+## Key results
+
+| Experiment | Setup | Result |
+| --- | --- | --- |
+| TC-EGA reproduction | YOLOv2 · INRIA Test, 288 images · AP50 (lower = stronger attack) | No pattern 91.11% → our retrained pattern 36.55% (upstream weights 36.58%) |
+| AdvTiles joint refinement | YOLOv5s · 3D synthetic, 6,080 views · ASR (higher = stronger attack) · 3 training seeds | 94.92 ± 0.86% vs 94.34 ± 0.74% for the full-range baseline (+0.58 pp, same direction in every seed) |
+| Transfer to other detectors | AdvTiles patterns fixed, no retraining | Faster R-CNN 38.48%, YOLOv5m 58.83% ASR |
+| Real photos, matched inputs | 41 photos of one person · generative clothing edit · YOLOv5s, confidence ≥ 0.5 | Target missed: TC-EGA 28/41 (68.3%), AdvTiles 3/41 (7.3%) |
+
+Rows use different detectors, application methods and denominators, so they are
+not a ranking. Full tables and figures are in
+[Experimental results](docs/experimental-results.md).
+
+## Real-photo test
+
+We took 42 photos of one person in four places, segmented the clothing, and had an
+image editor redraw it with each learned pattern. Pixels outside the clothing mask
+were restored to the original before running YOLOv5s.
+
+![Photo 10: original with a person box, clothing segmentation, reviewed mask, and edits with AdvTiles and TC-EGA patterns](docs/assets/experiment-results/photo-pipeline-10.png)
+
+| Scene | Eligible photos | Target missed: AdvTiles | Target missed: TC-EGA |
+| --- | ---: | ---: | ---: |
+| Escalator, lower body hidden | 8 | 0 | 2 |
+| Garden, near | 5 | 0 | 5 |
+| Garden, far | 5 | 0 | 5 |
+| Shop alley | 2 | 0 | 2 |
+| Street, far | 14 | 1 | 7 |
+| Street, near | 7 | 2 | 7 |
+| **Total** | **41** | **3 (7.3%)** | **28 (68.3%)** |
+
+Both patterns used the same photos, prompt and masks, with one generation per
+photo. Photo 08 was already missed before editing and is excluded. For TC-EGA,
+"missed" means no full-body match; in 2 of the 28 cases a partial person box
+(head or upper body) still scored ≥ 0.5.
+
+The editor redraws the pattern every time. Three generations of the same photo
+gave different motifs and scores:
+
+![Photo 10: original and three generations each for AdvTiles and TC-EGA, with person boxes](docs/assets/experiment-results/photo-repeat-10.png)
+
+Details: [Photo workflow](docs/photo-workflow.md) ·
+[Experimental results §5](docs/experimental-results.md#5-real-photo-edits-useful-diagnostics-limited-causal-attribution)
+
+## Limitations and next steps
+
+- The image editor reinterprets the reference pattern, so motif size and placement
+  change between generations and do not match the trained texture exactly.
+- A missed full-body match can still leave head or upper-body detections.
+- The photo study covers one person, 42 photos and one detector. No printed
+  clothing was tested.
+
+Next steps: apply the patterns without a generative editor, print and wear them,
+and test new people and places.
+
 ## What is here
 
 | Part | Implementation |
@@ -29,6 +85,15 @@ photo edits are generated images, not tests of manufactured clothing.
 | Distance experiments | Near, middle, and far experts; per-cell expert selection; joint selector/shape refinement |
 | Evaluation | Paired rendering conditions, clean-conditioned attack success, held-out backgrounds and detectors, seed summaries |
 | Photo processing | Reviewed-mask preparation, local compositing, YOLO boxes and scores, and partial-detection diagnostics |
+
+The presentation, docs and code use different names for the same AdvTiles steps:
+
+| Presentation (Korean) | Docs | Code |
+| --- | --- | --- |
+| 거리별 특화 학습 | near, middle and far experts | `advtiles_distance_train.py` |
+| 타일 조합 (formerly 교배) | expert selection | `advtiles_crossbreed.py`, `advtiles_crossbreed_train.py` |
+| 공동 학습 | joint selection and shape refinement | `advtiles_crossbreed_joint*.py` |
+| 강화된 기준 모델 | full-range continuation | `advtiles_control*.py`, `advtiles_seed_control*.py` |
 
 ```mermaid
 flowchart LR

@@ -25,8 +25,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 5374,
-      "sha256": "db080c6d71419b210e8433130bd4fe006ab9251e416da3fea6efbcbf3add0674"
+      "bytes": 9208,
+      "sha256": "1a7b95860a419d62ad010d6089178e2ad93683066ddd2b8fd63e2e9f16b6a5dd"
     },
     {
       "path": "THIRD_PARTY_NOTICES.md",
@@ -90,8 +90,8 @@
     },
     {
       "path": "docs/assets/experiment-results/manifest.json",
-      "bytes": 4897,
-      "sha256": "8ae17940b5e5203a54af1cb04502e03dc2f74a373f63d1a093a82f4c802a2818"
+      "bytes": 5775,
+      "sha256": "3fad843c8ebcfb57147b405fe2452615e5fd6c6917b7280a90d1e9198a97dc9d"
     },
     {
       "path": "docs/assets/experiment-results/photo-10-14-context.png",
@@ -107,6 +107,11 @@
       "path": "docs/assets/experiment-results/photo-matched-10.png",
       "bytes": 810734,
       "sha256": "863a231a343104676dbf27d8cc73d56875db1c922be534297c245e6398aaa296"
+    },
+    {
+      "path": "docs/assets/experiment-results/photo-pipeline-10.png",
+      "bytes": 737279,
+      "sha256": "73f087b402955327d59a08171f218f40736efdd8a0a883f8d15f11ba36f757d0"
     },
     {
       "path": "docs/assets/experiment-results/photo-repeat-10.png",

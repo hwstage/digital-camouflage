@@ -131,6 +131,28 @@
         1800,
         705
       ]
+    },
+    {
+      "path": "docs/assets/experiment-results/photo-pipeline-10.png",
+      "kind": "redacted_photo_figure",
+      "derived_from": [
+        {
+          "path": "docs/assets/experiment-results/photo-mask-process.png",
+          "sha256": "94769d8d5e7eac1d6eb05125b248529b38aea16f7ae19c3fd75c274bbd222636"
+        },
+        {
+          "path": "docs/assets/experiment-results/photo-matched-10.png",
+          "sha256": "863a231a343104676dbf27d8cc73d56875db1c922be534297c245e6398aaa296"
+        }
+      ],
+      "sha256": "73f087b402955327d59a08171f218f40736efdd8a0a883f8d15f11ba36f757d0",
+      "bytes": 737279,
+      "dimensions": [
+        1335,
+        720
+      ],
+      "annotation_language": "en",
+      "localization": "README summary figure. Panels cropped and resized from the two listed face-redacted figures; not pixel-identical to the reviewed panels."
     }
   ]
 }
