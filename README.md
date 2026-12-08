@@ -1,4 +1,5 @@
-# Digital Camouflage
+<img width="100%" alt="Digital Camouflage_ 익명화된 탐지 평가" src="https://github.com/user-attachments/assets/3fd2335c-aa1b-402c-8fb0-e9513bcefe0c" />
+
 
 Research code for learning clothing patterns that reduce person detection.
 We started with TC-EGA texture optimization, then implemented an AdvTiles-style
